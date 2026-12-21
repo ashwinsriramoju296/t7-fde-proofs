@@ -1,7 +1,7 @@
 """Bahrain logistics operator (archetype) fleet downtime alert from EngineAD.
 
 Source data: EngineAD vehicle engine anomaly detection dataset (inventory #18),
-McGill/Preteckt, CC BY-NC 4.0. A cached real sample of 6295 segments from one
+McGill/Preteckt, CC BY-NC 4.0. A cached real sample of 200 segments from one
 vehicle (truck 12) is shipped as enginead_sample.csv: segment_id, vehicle_id,
 label (0 normal, 1 anomaly), score (mean abs of 8 principal components).
 Pure stdlib.
@@ -12,7 +12,7 @@ import math
 from dataclasses import dataclass
 
 DEFAULT_ALERT_RATE = 0.10
-REVIEW_BUDGET = 630  # segments reviewed per run at 10% of 6295
+REVIEW_BUDGET = 20  # segments reviewed per run at 10% of 200
 
 
 def load(path="enginead_sample.csv"):
@@ -59,7 +59,7 @@ def report(path="enginead_sample.csv", alert_rate=DEFAULT_ALERT_RATE):
     a = alert(rows, alert_rate)
     return {
         "client": "Bahrain logistics operator (archetype)",
-        "source": "EngineAD (inventory #18), truck 12 sample, 6295 segments",
+        "source": "EngineAD (inventory #18), truck 12 sample, 200 segments",
         "segments_total": len(rows),
         "anomalies_total": sum(1 for r in rows if r["label"] == 1),
         "alert_rate": alert_rate,
