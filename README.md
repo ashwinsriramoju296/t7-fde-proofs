@@ -34,6 +34,14 @@ Working code, real datasets, real test runs. No PRD-only pieces. All clients are
 - Code: `service.py` require-fields check, range check, hold queue.
 - Real result on 303 rows: 297 accepted, 6 held (4 missing ca, 2 missing thal). Range gate rejects chol=999.
 
+## Day 2 - 2026-12-21
+
+| Piece | Archetype | Industry | Code | Dataset | Tests |
+|---|---|---|---|---|---|
+| 4 Site risk flag | Kuwait offshore operator | Offshore | p4_firms_site_risk | NASA FIRMS (inventory #6), 56 Kuwait hot spots | 7/7 pass |
+| 5 Fleet downtime alert | Bahrain logistics operator | Logistics | p5_enginead_fleet | EngineAD (inventory #18), 200 segments (truck 12) | 8/8 pass |
+| 6 Service interval | EU manufacturer | Manufacturing | p6_ev_battery_service | data.matr.io (inventory #19), 9 cycles | 7/7 pass |
+
 ## Not done (logged FAIL)
 - Docker build and Docker Hub push: no docker daemon in the build machine.
 - Neon live DB, Grafana dashboard, Sentry monitoring: not set up.
