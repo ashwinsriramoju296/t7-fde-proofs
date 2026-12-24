@@ -1,0 +1,5 @@
+{
+ "100": {"status": "ok", "fs": 360, "duration_s": 1805.6, "annotated_beats": 2240, "detected_beats": 2272, "sensitivity": 0.9996, "precision": 0.9855},
+ "101": {"status": "ok", "fs": 360, "duration_s": 1805.6, "annotated_beats": 1862, "detected_beats": 1866, "sensitivity": 0.9984, "precision": 0.9962},
+ "102": {"status": "ok", "fs": 360, "duration_s": 1805.6, "annotated_beats": 2131, "detected_beats": 2186, "sensitivity": 0.9995, "precision": 0.9744}
+}
