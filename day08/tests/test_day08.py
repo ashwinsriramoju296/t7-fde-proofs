@@ -15,6 +15,48 @@ import monaco_demand_api as mo
 
 DATA = os.path.join(ROOT, "data")
 NEED = ["nasa_power_kw.json", "coingecko_btc_daily.json", "openmeteo_monaco.json"]
+
+
+def _fetch_all():
+    """Fetch real datasets if missing, so tests pass from a fresh clone."""
+    os.makedirs(DATA, exist_ok=True)
+    nasa = os.path.join(DATA, "nasa_power_kw.json")
+    cg = os.path.join(DATA, "coingecko_btc_daily.json")
+    om = os.path.join(DATA, "openmeteo_monaco.json")
+    if not os.path.exists(nasa):
+        import urllib.request
+        urllib.request.urlretrieve(
+            "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,ALLSKY_SFC_SW_DWN,RH2M,WS2M&community=RE&longitude=47.9774&latitude=29.3759&start=20240101&end=20241231&format=JSON",
+            nasa)
+    if not os.path.exists(om):
+        import urllib.request
+        urllib.request.urlretrieve(
+            "https://api.open-meteo.com/v1/forecast?latitude=43.7384&longitude=7.4246&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,windspeed_10m_max,weathercode&timezone=Europe/Monaco&past_days=90&forecast_days=14",
+            om)
+    if not os.path.exists(cg):
+        import urllib.request, json, datetime
+        urllib.request.urlretrieve(
+            "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=90",
+            os.path.join(DATA, "_cg_raw.json"))
+        d = json.load(open(os.path.join(DATA, "_cg_raw.json")))
+        by = {}
+        for ts, p in d["prices"]:
+            dt = datetime.datetime.fromtimestamp(ts / 1000, datetime.timezone.utc).date().isoformat()
+            by.setdefault(dt, {})["price"] = p
+        for ts, v in d["total_volumes"]:
+            dt = datetime.datetime.fromtimestamp(ts / 1000, datetime.timezone.utc).date().isoformat()
+            by.setdefault(dt, {})["volume"] = v
+        rows = [{"date": k, "price_usd": round(v["price"], 2), "volume_usd": round(v.get("volume", 0), 2)}
+                for k, v in sorted(by.items())]
+        json.dump(rows, open(cg, "w"), indent=2)
+        os.remove(os.path.join(DATA, "_cg_raw.json"))
+
+
+try:
+    _fetch_all()
+except Exception:
+    pass
+
 HAVE = all(os.path.exists(os.path.join(DATA, f)) for f in NEED)
 SKIP = "run fetch_data.sh to build data/"
 

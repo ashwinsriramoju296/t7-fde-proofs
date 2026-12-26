@@ -1,0 +1,28 @@
+Day 8 Track 7 run log (2026-12-26)
+
+$ bash fetch_data.sh
+done: data
+files: data/nasa_power_kw.json (25504 bytes), data/coingecko_btc_daily.json (8629 bytes), data/openmeteo_monaco.json (4103 bytes)
+
+$ python3 kuwait_power_watch.py
+Kuwait POWER rows: 366 flagged: 26 rate: 0.071 alerts: 6
+  alert window 20240209 flagged 3
+  alert window 20240210 flagged 3
+  alert window 20240211 flagged 3
+  alert window 20240313 flagged 3
+  alert window 20240314 flagged 3
+  alert window 20240315 flagged 3
+
+$ python3 bahrain_crypto_risk.py
+Crypto rows: 91 anomalies: 6 max score: 100.0 avg: 30.43
+top risk: {'date': '2026-12-04', 'price': 45979.27, 'score': 100.0, 'momentum7d': -0.2452, 'vol7': 0.0544}
+
+$ python3 monaco_demand_api.py
+Monaco rows: 104 avg risk: 8.07 high: 1 moderate: 6 low: 97
+
+$ python3 -m unittest discover -s tests
+Ran 26 tests in 0.685s
+OK
+
+BLOCKED-TOOL: hosted endpoint. No Docker daemon or public URL on this machine.
+Error: cannot deploy container; no public URL. Logged once. Workaround: stdlib http.server via `python3 monaco_demand_api.py serve`.
