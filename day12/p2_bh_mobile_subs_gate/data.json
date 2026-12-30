@@ -1,0 +1,92 @@
+{
+  "source": "World Bank Open Data API",
+  "indicator_id": "IT.CEL.SETS.P2",
+  "indicator_name": "Mobile cellular subscriptions (per 100 people)",
+  "country": "Bahrain",
+  "country_code": "BHR",
+  "fetched_at": "2026-12-30T07:25:14.286769+00:00",
+  "license": "CC BY 4.0 (World Bank)",
+  "url": "https://api.worldbank.org/v2/country/BHR/indicator/IT.CEL.SETS.P2?format=json&per_page=60&date=2005:2024",
+  "rows": [
+    {
+      "year": 2005,
+      "value": 82.2538826768918
+    },
+    {
+      "year": 2006,
+      "value": 91.2343231270699
+    },
+    {
+      "year": 2007,
+      "value": 105.539410159778
+    },
+    {
+      "year": 2008,
+      "value": 128.559293450425
+    },
+    {
+      "year": 2009,
+      "value": 118.449482724389
+    },
+    {
+      "year": 2010,
+      "value": 129.157861073288
+    },
+    {
+      "year": 2011,
+      "value": 140.350600963929
+    },
+    {
+      "year": 2012,
+      "value": 174.619564368418
+    },
+    {
+      "year": 2013,
+      "value": 175.802157646776
+    },
+    {
+      "year": 2014,
+      "value": 177.400125528622
+    },
+    {
+      "year": 2015,
+      "value": 183.919614500055
+    },
+    {
+      "year": 2016,
+      "value": 209.489131255928
+    },
+    {
+      "year": 2017,
+      "value": 159.546894557674
+    },
+    {
+      "year": 2018,
+      "value": 139.735421260048
+    },
+    {
+      "year": 2019,
+      "value": 129.142743677937
+    },
+    {
+      "year": 2020,
+      "value": 119.41160169027
+    },
+    {
+      "year": 2021,
+      "value": 128.078912532195
+    },
+    {
+      "year": 2022,
+      "value": 139.636142863944
+    },
+    {
+      "year": 2023,
+      "value": 153.899937948582
+    },
+    {
+      "year": 2024,
+      "value": 144.121927831696
+    }
+  ]
+}
