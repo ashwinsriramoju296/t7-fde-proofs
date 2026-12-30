@@ -1,0 +1,72 @@
+{
+  "source": "World Bank Open Data API",
+  "indicator_id": "IS.SHP.GOOD.TU",
+  "indicator_name": "Container port traffic (TEU)",
+  "country": "France",
+  "country_code": "FRA",
+  "fetched_at": "2026-12-30T07:25:16.247849+00:00",
+  "license": "CC BY 4.0 (World Bank)",
+  "url": "https://api.worldbank.org/v2/country/FRA/indicator/IS.SHP.GOOD.TU?format=json&per_page=60&date=2005:2024",
+  "rows": [
+    {
+      "year": 2010,
+      "value": 3915704
+    },
+    {
+      "year": 2011,
+      "value": 3865087
+    },
+    {
+      "year": 2012,
+      "value": 4076391
+    },
+    {
+      "year": 2013,
+      "value": 4285777
+    },
+    {
+      "year": 2014,
+      "value": 4424205
+    },
+    {
+      "year": 2015,
+      "value": 4463203
+    },
+    {
+      "year": 2016,
+      "value": 4471870
+    },
+    {
+      "year": 2017,
+      "value": 4964947
+    },
+    {
+      "year": 2018,
+      "value": 5051326
+    },
+    {
+      "year": 2019,
+      "value": 4992918
+    },
+    {
+      "year": 2020,
+      "value": 4435697
+    },
+    {
+      "year": 2021,
+      "value": 5522541
+    },
+    {
+      "year": 2022,
+      "value": 5593633
+    },
+    {
+      "year": 2023,
+      "value": 4869539
+    },
+    {
+      "year": 2024,
+      "value": 5371045
+    }
+  ]
+}
