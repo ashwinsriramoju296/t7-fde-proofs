@@ -1,0 +1,92 @@
+{
+  "source": "World Bank Open Data API",
+  "indicator_id": "NY.GDP.MKTP.CD",
+  "indicator_name": "GDP (current US$)",
+  "country": "Kuwait",
+  "country_code": "KWT",
+  "fetched_at": "2026-12-30T07:25:00.624522+00:00",
+  "license": "CC BY 4.0 (World Bank)",
+  "url": "https://api.worldbank.org/v2/country/KWT/indicator/NY.GDP.MKTP.CD?format=json&per_page=60&date=2005:2024",
+  "rows": [
+    {
+      "year": 2005,
+      "value": 80798630136.9863
+    },
+    {
+      "year": 2006,
+      "value": 101557330723.423
+    },
+    {
+      "year": 2007,
+      "value": 114634043361.692
+    },
+    {
+      "year": 2008,
+      "value": 147379737229.753
+    },
+    {
+      "year": 2009,
+      "value": 105968691905.415
+    },
+    {
+      "year": 2010,
+      "value": 115416245241.742
+    },
+    {
+      "year": 2011,
+      "value": 154039231245.856
+    },
+    {
+      "year": 2012,
+      "value": 174047662680.041
+    },
+    {
+      "year": 2013,
+      "value": 174168116534.844
+    },
+    {
+      "year": 2014,
+      "value": 162650450684.725
+    },
+    {
+      "year": 2015,
+      "value": 114585555688.511
+    },
+    {
+      "year": 2016,
+      "value": 109406674124.652
+    },
+    {
+      "year": 2017,
+      "value": 120687539805.505
+    },
+    {
+      "year": 2018,
+      "value": 138646316350.727
+    },
+    {
+      "year": 2019,
+      "value": 140856394860.529
+    },
+    {
+      "year": 2020,
+      "value": 111045470605.715
+    },
+    {
+      "year": 2021,
+      "value": 148350671489.144
+    },
+    {
+      "year": 2022,
+      "value": 183502046693.878
+    },
+    {
+      "year": 2023,
+      "value": 165462656226.772
+    },
+    {
+      "year": 2024,
+      "value": 160903106639.233
+    }
+  ]
+}
