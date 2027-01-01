@@ -1,0 +1,3 @@
+{"run_at": "2027-01-01T04:10:54.317360+00:00", "rows": 25, "valid_rows": 25, "missing_rows": 0, "z_threshold": 2.0, "breaches": 0, "latest_period": "2023-05-25", "latest_value": 5.8747}
+{"run_at": "2027-01-01T04:10:57.155142+00:00", "rows": 25, "valid_rows": 25, "missing_rows": 0, "z_threshold": 2.0, "breaches": 0, "latest_period": "2023-05-25", "latest_value": 5.8747}
+{"run_at": "2027-01-01T04:11:02.192520+00:00", "rows": 25, "valid_rows": 25, "missing_rows": 0, "z_threshold": 2.0, "breaches": 0, "latest_period": "2023-05-25", "latest_value": 5.8747}
