@@ -1,0 +1,2 @@
+{"run_at": "2027-01-01T04:12:50.794342+00:00", "rows": 22, "valid_rows": 22, "missing_rows": 0, "z_threshold": 2.0, "breaches": 1, "latest_period": "2023-05-22", "latest_value": 56.6167}
+{"run_at": "2027-01-01T04:12:51.042211+00:00", "rows": 22, "valid_rows": 22, "missing_rows": 0, "z_threshold": 2.0, "breaches": 1, "latest_period": "2023-05-22", "latest_value": 56.6167}
